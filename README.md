@@ -24,3 +24,18 @@ Controls:
 - No external game engine required
 
 Built by Angela Hudson - 2026
+
+# FroggerForge
+
+A public project by DaCameraGirl.
+
+## Live demo
+
+https://dacameragirl.github.io/FroggerForge/
+
+
+## Portfolio status
+
+Public project repository. Existing documentation and multilingual content are preserved. Live-link information is included only from verified repository metadata. No application audit, gameplay test, build, dependency install, or deployment change is claimed.
+
+
